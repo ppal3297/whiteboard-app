@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Whiteboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="toolbar">
+    <div class="toolbar-group">
+      <button id="draw-btn" class="active" aria-pressed="true">Draw</button>
+      <button id="erase-btn" aria-pressed="false">Erase</button>
+    </div>
+    <div class="toolbar-group">
+      <label for="color-picker">Color</label>
+      <input type="color" id="color-picker" value="#000000" />
+      <label for="size-range">Size</label>
+      <input type="range" id="size-range" min="2" max="50" value="8" />
+    </div>
+    <button id="clear-btn">Clear</button>
+    <div class="toolbar-group">
+      <label for="page-select">Page</label>
+      <select id="page-select" aria-label="Select whiteboard page"></select>
+      <button id="new-page-btn">New Page</button>
+    </div>
+    <div class="toolbar-group">
+      <label for="doc-select">Document</label>
+      <select id="doc-select" aria-label="Select whiteboard document"></select>
+      <button id="new-doc-btn">New Document</button>
+      <button id="save-doc-btn">Save Document</button>
+    </div>
+  </div>
+
+  <div id="canvas-container">
+    <canvas id="board"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
